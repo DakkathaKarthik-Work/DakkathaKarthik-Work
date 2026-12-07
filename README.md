@@ -1,16 +1,21 @@
-## Hi there 👋
+👋 Hi, I'm Karthik!
 
-<!--
-**DakkathaKarthik-Work/DakkathaKarthik-Work** is a ✨ _special_ ✨ repository because its `README.md` (this file) appears on your GitHub profile.
+I'm a Computer Science Engineering graduate passionate about technology, programming, and building real-world applications.
 
-Here are some ideas to get you started:
+💻 **What I'm Interested In**
+- Python Programming
+- Full-Stack Web Development
+- HTML, CSS & JavaScript
+- MySQL & Database Management
+- Artificial Intelligence & Machine Learning
 
-- 🔭 I’m currently working on ...
-- 🌱 I’m currently learning ...
-- 👯 I’m looking to collaborate on ...
-- 🤔 I’m looking for help with ...
-- 💬 Ask me about ...
-- 📫 How to reach me: ...
-- 😄 Pronouns: ...
-- ⚡ Fun fact: ...
--->
+🚀 **Currently Working On**
+- Improving my problem-solving and coding skills.
+- Building practical projects.
+- Exploring modern web technologies and AI.
+
+🎯 **My Goal:** To become a skilled software developer by continuously learning, building projects, and solving real-world problems.
+
+🤝 Open to learning opportunities, collaborations, and entry-level software development roles.
+
+📫 Let's connect and build something amazing!
